@@ -1,0 +1,1 @@
+![](https://static.wixstatic.com/media/c6cff5_6bf3b6b728bc4e738988a81b38969193~mv2.png/v1/fill/w_38,h_38,al_c,usm_0.66_1.00_0.01/c6cff5_6bf3b6b728bc4e738988a81b38969193~mv2.png)
